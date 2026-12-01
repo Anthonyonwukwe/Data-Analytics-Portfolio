@@ -1,6 +1,5 @@
 # Data-Analytics-Portfolio
-Professional portfolio showcasing Excel and Power BI data analytics projects, dashboards, statistical analysis and business insights.
-Sleep Disorder and Lifestyle Analysis
+A Professional portfolio showcasing my Excel and Power BI data analytics projects, dashboards, statistical analysis and business insights about Sleep Disorder and Lifestyle Analysis.
 
 Project Overview
 

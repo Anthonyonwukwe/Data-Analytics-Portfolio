@@ -1,6 +1,6 @@
 #  Sleep Health & Lifestyle Analysis
 
-<img width="400" height="300" alt="benefits-of-myofunctional-therapy-scaled-" src="https://github.com/user-attachments/assets/2faa1a4f-e941-49a6-b4cd-831ad1eb1dee" />
+<img width="300" height="250" alt="benefits-of-myofunctional-therapy-scaled-" src="https://github.com/user-attachments/assets/2faa1a4f-e941-49a6-b4cd-831ad1eb1dee" />
 
 ##  Project Overview
 

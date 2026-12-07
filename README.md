@@ -1,6 +1,6 @@
 #  Sleep Health & Lifestyle Analysis
 
-https://www.shutterstock.com/image-photo/old-tired-man-sleeping-on-260nw-1718626975.jpg
+<img width="1000" height="628" alt="benefits-of-myofunctional-therapy-scaled-" src="https://github.com/user-attachments/assets/2faa1a4f-e941-49a6-b4cd-831ad1eb1dee" />
 
 ##  Project Overview
 

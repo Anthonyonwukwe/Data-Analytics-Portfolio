@@ -1,5 +1,7 @@
 #  Sleep Health & Lifestyle Analysis
 
+https://www.shutterstock.com/image-photo/old-tired-man-sleeping-on-260nw-1718626975.jpg
+
 ##  Project Overview
 
 This project analyzes the relationship between lifestyle habits, sleep behaviors, stress levels, and sleep disorders using a dataset of **30,000 individuals**.

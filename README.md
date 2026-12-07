@@ -361,5 +361,5 @@ Sleep-Health-Analysis/
 
 This project demonstrates how statistical analysis can be used to identify the drivers of sleep quality. While commonly cited factors such as screen time and physical activity showed little influence, **Sleep Duration emerged as the strongest and most statistically significant predictor of Sleep Quality**, explaining a substantial portion of sleep-health variation across the population.
 
-For further collaboration and Project engagement, I can be reach at 
+For further collaboration and Project engagement, I can be reach on 
 anthonyonwukwe@gmail.com

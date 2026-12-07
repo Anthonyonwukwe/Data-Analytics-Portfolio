@@ -204,11 +204,11 @@ of the variation in sleep quality.
 
 | Variable | Coefficient | p-value | Significant |
 |------------|-----------:|---------:|------------|
-| Age | 0.00007 | 0.933 | ❌ |
-| Physical Activity | 0.00209 | 0.077 | ❌ |
-| Screen Time | 0.00536 | 0.270 | ❌ |
-| Daily Steps | -0.00001 | 0.215 | ❌ |
-| Sleep Duration | 1.22814 | <0.001 | ✅ |
+| Age | 0.00007 | 0.933 |
+| Physical Activity | 0.00209 | 0.077 |
+| Screen Time | 0.00536 | 0.270 |
+| Daily Steps | -0.00001 | 0.215 |
+| Sleep Duration | 1.22814 | <0.001 |
 
 ---
 
@@ -358,3 +358,5 @@ Sleep-Health-Analysis/
 #  Conclusion
 
 This project demonstrates how statistical analysis can be used to identify the drivers of sleep quality. While commonly cited factors such as screen time and physical activity showed little influence, **Sleep Duration emerged as the strongest and most statistically significant predictor of Sleep Quality**, explaining a substantial portion of sleep-health variation across the population.
+
+For further collaboration and Project engagement, I can be reach at anthonyonwukwe@gmail.com
